@@ -6,7 +6,7 @@ Pick a Ghidra release and the installer downloads it, verifies it, sets up the r
 
 | macOS | Windows |
 |---|---|
-| ![Ghidra Installer on macOS](https://github.com/macifysoft/Ghidra-Installer/blob/main/screenshots/macos.jpg?raw=true) | ![Ghidra Installer on Windows](https://github.com/macifysoft/Ghidra-Installer/blob/main/screenshots/windows.jpg?raw=true) |
+| ![Ghidra Installer on macOS](https://github.com/macifysoft/Ghidra-Installer/blob/main/screenshots/macos.jpg?raw=true) | ![Ghidra Installer on Windows](https://github.com/macifysoft/Ghidra-Installer/blob/main/screenshots/windows-2.jpg?raw=true) |
 
 ## What it does
 
