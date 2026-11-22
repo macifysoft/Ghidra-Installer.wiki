@@ -1,0 +1,1 @@
+Ghidra Installer by [Macify Software](https://macify.co.uk) · An independent community project, not affiliated with the NSA · [Releases](https://github.com/macifysoft/Ghidra-Installer/releases) · [Issues](https://github.com/macifysoft/Ghidra-Installer/issues)
